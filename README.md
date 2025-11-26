@@ -12,7 +12,7 @@ This Black Friday, [get 75% off your first year](https://engine.discount/recomme
 
 [Grab 4 months of FREE](https://engine.discount/recommends/wp-engine/) premium managed WordPress hosting during the WP Engine Black Friday offering in 2025. Get high-performance WordPress hosting with robust security.
 
-<a href="​​https://engine.discount/recommends/wp-engine/" target="_blank" rel="noopener nofollow">  <img src="https://yupbeat.com/wp-content/uploads/2025/10/discount-button.jpeg" alt="WP Engine black friday offer” /></a>
+<a href="​​https://engine.discount/recommends/wp-engine/" target="_blank" rel="noopener nofollow">  <img src="https://yupbeat.com/wp-content/uploads/2025/10/discount-button.jpeg" alt="WP Engine black friday offer" /></a>
 
 ## 50% Off WP Engine Black Friday Discount
 
